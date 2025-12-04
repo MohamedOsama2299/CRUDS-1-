@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>CRUDS_1_</RootNamespace>
+    <StartupObject>CRUDS_1_.Program</StartupObject>
   </PropertyGroup>
 
   <ItemGroup>
