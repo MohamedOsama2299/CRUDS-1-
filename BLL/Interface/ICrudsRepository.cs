@@ -12,5 +12,6 @@ namespace BLL.Interface
         int Add(T model);
         int Update(T model);
         int Delete(T model);
+        decimal CalculateFinalPrice(decimal Price, decimal Tax, decimal Advertisement, decimal Discount);
     }
 }

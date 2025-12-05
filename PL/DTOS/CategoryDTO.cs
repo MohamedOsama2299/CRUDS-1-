@@ -6,6 +6,6 @@ namespace PL.DTOS
 {
       public class CategoryDTO
     {
-        public List<ProductDTO> Products { get; set; }
+        public string name{ get; set; }
     }
 }

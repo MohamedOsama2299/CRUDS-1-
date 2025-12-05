@@ -8,8 +8,8 @@ namespace PL.Mapping
     {
         public CRUDSProfile()
         {
-            CreateMap<Product, ProductDTO>();
-            CreateMap<Category, CategoryDTO>();
+            CreateMap<Product, ProductDTO>().ReverseMap();
+            CreateMap<Category, CategoryDTO>().ReverseMap();
         }
     }
 }

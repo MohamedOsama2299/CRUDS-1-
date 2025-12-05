@@ -18,28 +18,29 @@ namespace BLL.Repository
         {
             return _context.Set<T>().ToList();
         }
-
         public T? Get(int id)
         {
             return _context.Set<T>().FirstOrDefault(x => x.Id == id);
         }
-
         public int Add(T model)
         {
             _context.Set<T>().Add(model);
             return _context.SaveChanges();
         }
-
         public int Update(T model)
         {
             _context.Set<T>().Update(model);
             return _context.SaveChanges();
         }
-
         public int Delete(T model)
         {
             _context.Set<T>().Remove(model);
             return _context.SaveChanges();
+        }
+        public decimal CalculateFinalPrice(decimal Price, decimal Tax, decimal Advertisement, decimal Discount)
+        {
+            decimal finalPrice = Price + Tax + Advertisement - Discount;
+            return finalPrice;
         }
     }
 }

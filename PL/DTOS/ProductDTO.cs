@@ -12,6 +12,7 @@ namespace PL.DTOS
         public decimal Discount { get; set; }
         public int StockQuantity { get; set; }
         public int CategoryID { get; set; }
+        public string CategoryName { get; set; }
 
     }
 }
